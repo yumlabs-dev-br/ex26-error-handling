@@ -1,0 +1,8 @@
+{
+  "name": "ex26-error-handling",
+  "version": "1.0.0",
+  "description": "Exercício 26 — Tratamento Global de Erros",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.18.2" }
+}
